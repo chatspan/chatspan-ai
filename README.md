@@ -125,7 +125,7 @@ To report a bug or a problem, open an issue in this repository.
 
 ## License
 
-[PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) (source-available: noncommercial unmodified use only; no modifications, redistribution, or commercial use). Copyright © 2026 shifulegend. Every installer includes `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` (each bundled package with its licence); the Windows installer shows the licence before installing.
+[PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) (free for noncommercial use; no modifications, redistribution, or commercial use). Copyright © 2026 shifulegend. Every installer includes `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` (each bundled package with its licence); the Windows installer shows the licence before installing.
 ![Consent yes](assets/screenshots/04-consent-yes.png)
 
 ![Compact now menu](assets/screenshots/05-compact-now-menu.png)
