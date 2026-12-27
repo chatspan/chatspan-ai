@@ -70,11 +70,11 @@ One app for Windows and Linux that runs on your own computer. Your chats are sav
 
 ## Install (beta)
 
-Download from the [latest release](https://github.com/shifulegend/chatspan-ai/releases/latest):
+Download from the [latest release](https://github.com/chatspan/chatspan-ai/releases/latest):
 
 - **Windows:** run `ChatSpan-AI-Setup.exe`. It installs to `C:\Program Files\ChatSpan AI` and adds Start menu and desktop shortcuts. The installer also offers "only for me" (no admin rights).
 - **Debian, Ubuntu and derivatives:** `sudo apt install ./chatspan-ai_amd64.deb`, then start **ChatSpan AI** from your app menu or run `chatspan-ai`. It installs to `/opt/chatspan-ai`.
-- **Other Linux (x86_64), no root:** `curl -fsSL https://github.com/shifulegend/chatspan-ai/releases/latest/download/install-linux.sh | sh` installs under `~/.local/share/chatspan-ai-app`. To remove the program (your chats stay), run the same command ending `| sh -s -- --uninstall`.
+- **Other Linux (x86_64), no root:** `curl -fsSL https://github.com/chatspan/chatspan-ai/releases/latest/download/install-linux.sh | sh` installs under `~/.local/share/chatspan-ai-app`. To remove the program (your chats stay), run the same command ending `| sh -s -- --uninstall`.
 
 Each release lists SHA-256 checksums in `SHA256SUMS.txt`. Versions for Mac and Android are not available yet.
 
