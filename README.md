@@ -2,7 +2,7 @@
 
 **Long chats that never forget.** ChatSpan AI is a chat app for any OpenAI-compatible model that runs on your own computer. When a chat gets long, it sums up the older part and keeps every original word, so it can still find the detail you mentioned an hour ago.
 
-License: PolyForm Strict 1.0.0. Beta. Windows and Linux.
+Free for noncommercial use. Beta. Windows and Linux.
 
 <p align="center">
   <video src="assets/chatspan-ai-launch.mp4" poster="assets/chatspan-ai-launch-poster.jpg" controls muted playsinline width="720">
@@ -16,7 +16,7 @@ License: PolyForm Strict 1.0.0. Beta. Windows and Linux.
 
 Real screenshots from the Linux app connected to a local Ollama model
 (qwen2.5:1.5b for chat, nomic-embed-text for search by meaning). No API key
-was used, and usage statistics were set to No.
+was used, and usage statistics were set to Yes.
 
 ![Linux install and checksum check](assets/screenshots/01-linux-install-and-checksum.png)
 
@@ -125,8 +125,4 @@ To report a bug or a problem, open an issue in this repository.
 
 ## License
 
-[PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) (free for noncommercial use; no modifications, redistribution, or commercial use). Copyright © 2026 shifulegend. Every installer includes `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` (each bundled package with its licence); the Windows installer shows the licence before installing.
-![Consent yes](assets/screenshots/04-consent-yes.png)
-
-![Compact now menu](assets/screenshots/05-compact-now-menu.png)
-
+[PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) (free for noncommercial use, unmodified only; no modifications, redistribution, or commercial use). Copyright © 2026 shifulegend. Every installer includes `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` (each bundled package with its licence); the Windows installer shows the licence before installing.
