@@ -74,11 +74,13 @@ Download from the [latest release](https://github.com/chatspan/chatspan-ai/relea
 
 - **Windows:** run `ChatSpan-AI-Setup.exe`. It installs to `C:\Program Files\ChatSpan AI` and adds Start menu and desktop shortcuts. The installer also offers "only for me" (no admin rights).
 - **Debian, Ubuntu and derivatives:** `sudo apt install ./chatspan-ai_amd64.deb`, then start **ChatSpan AI** from your app menu or run `chatspan-ai`. It installs to `/opt/chatspan-ai`.
-- **Other Linux (x86_64), no root:** `curl -fsSL https://github.com/chatspan/chatspan-ai/releases/latest/download/install-linux.sh | sh` installs under `~/.local/share/chatspan-ai-app`. To remove the program (your chats stay), run the same command ending `| sh -s -- --uninstall`.
+- **Other Linux (x86_64), no root:** `curl -fsSL https://github.com/chatspan/chatspan-ai/releases/latest/download/install-linux.sh | sh` installs under `~/.local/share/chatspan-ai-app`. Close ChatSpan AI before you upgrade. To remove the program (your chats stay), run the same command ending `| sh -s -- --uninstall`.
+
+For the app's own window on Linux, install GTK 3 and WebKitGTK. The `.deb` installs them for you; the `.tar.gz` and install script do not. Without them, the app opens in a web browser tab. On Debian and Ubuntu, run `sudo apt install gir1.2-gtk-3.0 gir1.2-webkit2-4.1 libgirepository-1.0-1 libcairo2 libcairo-gobject2`. The Fedora and Arch commands are in the bundle's `INSTALL.txt`.
 
 Each release lists SHA-256 checksums in `SHA256SUMS.txt`. Versions for Mac and Android are not available yet.
 
-Your chats and settings live in your user data folder (`%LOCALAPPDATA%\ChatSpanAI` on Windows, `~/.local/share/chatspan-ai` on Linux), never in the install folder, so upgrading or uninstalling does not touch them. A new install starts with an empty database.
+Your chats and settings live in your user data folder (`%LOCALAPPDATA%\ChatSpanAI` on Windows, `~/.local/share/chatspan-ai` on Linux, or `$XDG_DATA_HOME/chatspan-ai` when `XDG_DATA_HOME` is set), never in the install folder (on Linux the program is in `~/.local/share/chatspan-ai-app`), so upgrading or uninstalling does not touch them. Installs up to 0.1.0b8 put the program in the data folder too; 0.1.0b9 moves it to `~/.local/share/chatspan-ai-app` and leaves your chats in place. A new install starts with an empty database.
 
 ## First start
 
