@@ -82,19 +82,23 @@ Your chats and settings live in your user data folder (`%LOCALAPPDATA%\ChatSpanA
 
 ## First start
 
-Open ChatSpan AI and add a provider under **More → Provider → Add provider…** (OpenAI, OpenRouter, Gemini, Ollama, llama.cpp or any OpenAI-compatible address). Change other options in the **Settings** dialog; no files need editing.
+Open ChatSpan AI and accept the Terms of Use. The setup window then asks you to connect a model. Pick a provider: CometAPI, OpenAI, OpenRouter, Groq, Google AI Studio (Gemini), Ollama, LM Studio, Project Zero, or Other for any OpenAI-compatible address. Enter the address and key when needed, then pick a model. After setup, the app asks whether to share usage statistics.
+
+To add or change a provider later, open the **⋯** menu and pick **Add provider…** in the **Provider** list. Change other options in the **Settings** dialog; no files need editing.
 
 > [!TIP]
-> Testing a small local model? Override its context window under **More → Set context limit** so the context meter starts compaction at the right point.
+> Testing a small local model? Override its context window in the **⋯** menu with **Set context limit** so the context meter starts compaction at the right point.
 
 ## API
 
-The installed app also serves a local REST API at `http://127.0.0.1:24287`, with streaming over Server-Sent Events:
+The installed app also serves a local REST API at `http://127.0.0.1:24287` (if that port is busy, the app uses another port), with streaming over Server-Sent Events.
+
+When `APP_ACCESS_TOKEN` is not set, the desktop app makes a new random token on every start. Set `APP_ACCESS_TOKEN` in `<data folder>/.env` or in **Settings** to use a fixed token. Send it as a Bearer token:
 
 ```bash
-curl -s -X POST http://127.0.0.1:24287/api/models/refresh
-curl -s -X POST http://127.0.0.1:24287/api/sessions -H "content-type: application/json" -d '{}'
-curl -s -X POST http://127.0.0.1:24287/api/sessions/<session_id>/chat -H "content-type: application/json" -d '{"content":"Hello!","stream":true}'
+curl -s -X POST http://127.0.0.1:24287/api/models/refresh -H "Authorization: Bearer $APP_ACCESS_TOKEN"
+curl -s -X POST http://127.0.0.1:24287/api/sessions -H "Authorization: Bearer $APP_ACCESS_TOKEN" -H "content-type: application/json" -d '{}'
+curl -s -X POST http://127.0.0.1:24287/api/sessions/<session_id>/chat -H "Authorization: Bearer $APP_ACCESS_TOKEN" -H "content-type: application/json" -d '{"content":"Hello!","stream":true}'
 ```
 
 ## How it works
