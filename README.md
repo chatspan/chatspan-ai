@@ -4,6 +4,9 @@
 
 Free for noncommercial use. Beta. Windows and Linux.
 
+[![Latest release](https://img.shields.io/github/v/release/chatspan/chatspan-ai?label=release&include_prereleases)](https://github.com/chatspan/chatspan-ai/releases/latest)
+[![License: PolyForm Strict 1.0.0](https://img.shields.io/badge/license-PolyForm%20Strict%201.0.0-blue)](LICENSE)
+
 <p align="center">
   <video src="assets/chatspan-ai-launch.mp4" poster="assets/chatspan-ai-launch-poster.jpg" controls muted playsinline width="720">
     <a href="assets/chatspan-ai-launch.mp4"><img src="assets/chatspan-ai-launch-poster.jpg" alt="Poster of the ChatSpan AI launch video: a long chat reaches its context limit, older turns are summed up, and a question about the first message still gets the right answer." width="720"></a>
@@ -24,15 +27,15 @@ was used, and usage statistics were set to Yes.
 
 ![Pick Ollama models](assets/screenshots/03-pick-ollama-models.png)
 
-![Consent yes](assets/screenshots/04-consent-yes.png)
-
 ![Compact now menu](assets/screenshots/05-compact-now-menu.png)
 
 ![Recall after compaction](assets/screenshots/06-recall-after-compaction.png)
 
+[![Linux demo: connect Ollama and chat](assets/chatspan-ai-linux-ollama-demo-poster.png)](assets/chatspan-ai-linux-ollama-demo.mp4)
+
 Watch the full Linux install, Ollama connection, and first chat:
 [chatspan-ai-linux-ollama-demo.mp4](assets/chatspan-ai-linux-ollama-demo.mp4)
-(2 minutes 39 seconds, 2 MB)
+(2 minutes 39 seconds, 2.67 MB)
 
 Checksums for the demo video and screenshots are in
 [assets/SHA256SUMS-demo.txt](assets/SHA256SUMS-demo.txt). Release downloads
@@ -69,6 +72,8 @@ One app for Windows and Linux that runs on your own computer. Your chats are sav
 - **Web UI + API:** A keyboard-accessible web app and a streaming HTTP API (REST + Server-Sent Events).
 
 ## Install (beta)
+
+Runs on Windows and on Linux x86_64. Linux builds need glibc 2.35 or newer (for example Ubuntu 22.04 or newer).
 
 Download from the [latest release](https://github.com/chatspan/chatspan-ai/releases/latest):
 
@@ -119,11 +124,11 @@ flowchart LR
 
 ## Privacy
 
-The installed app asks whether to share usage statistics. If you say yes, it sends records under a random install ID: app starts and activity, setup type, country, the optional answer to where you heard of the app, provider and model family, message and reply statistics, feature use and crash locations. The full list is at [chatspanai.com/privacy.html](https://www.chatspanai.com/privacy.html). It never sends chat transcripts or message content. If you say no, it sends nothing and the ID is deleted. You can change this in **Settings → Logging → Share usage statistics**.
+The installed app asks whether to share usage statistics. If you say yes, it sends records under a random install ID: app starts and activity, setup type, country, the optional answer to where you heard of the app, provider and model family, message and reply statistics, feature use and crash locations. The full list is at [chatspanai.com/privacy.html](https://www.chatspanai.com/privacy.html). It never sends chat transcripts or message content. The analytics service sees your IP address when the app connects, works out your country from it, keeps no city or finer location and discards the IP address. If you say no, it sends nothing and the ID is deleted. You can change this in **Settings → Logging → Share usage statistics**.
 
 ## Problems
 
-To report a bug or a problem, open an issue in this repository.
+To report a bug or a problem, use **Send feedback** in the app's **⋯** menu. For privacy requests, use the form at [chatspanai.com/privacy.html](https://www.chatspanai.com/privacy.html). For security problems, do not open a public issue; report them privately as described in [SECURITY.md](SECURITY.md).
 
 ## Status
 

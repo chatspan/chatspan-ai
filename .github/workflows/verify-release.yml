@@ -20,10 +20,15 @@ jobs:
       - name: Download the latest release and check it
         env:
           GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           set -euo pipefail
           mkdir dl && cd dl
-          gh release download --repo "$GITHUB_REPOSITORY" --pattern '*'
+          if [ -n "${RELEASE_TAG:-}" ]; then
+            gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern '*'
+          else
+            gh release download --repo "$GITHUB_REPOSITORY" --pattern '*'
+          fi
           ls -l
           sha256sum -c SHA256SUMS.txt
           python3 - <<'PY'
