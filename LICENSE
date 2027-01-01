@@ -1,6 +1,6 @@
 Copyright © 2026 shifulegend
 
-These terms cover ChatSpan AI's own code only. The third-party software included with it keeps its own licence, as listed in THIRD-PARTY-NOTICES.txt. The libraries there under the GNU Lesser General Public License (LGPL), among them PyGObject, pycairo, GLib, GObject Introspection, libblkid and libmount (in the Linux package), and the autocommand code inside setuptools, stay under the LGPL: you may replace them with your own modified versions, and reverse-engineer ChatSpan AI as far as needed to do that and to debug those changes. THIRD-PARTY-NOTICES.txt links to the source of each version included. Nothing in these terms limits those rights.
+These terms cover ChatSpan AI's own code only. The third-party software included with it keeps its own licence, as listed in THIRD-PARTY-NOTICES.txt, which each installer includes. The libraries there under the GNU Lesser General Public License (LGPL), among them PyGObject, pycairo, GLib, GObject Introspection, libblkid and libmount (in the Linux package), and the autocommand code inside setuptools, stay under the LGPL: you may replace them with your own modified versions, and reverse-engineer ChatSpan AI as far as needed to do that and to debug those changes. THIRD-PARTY-NOTICES.txt links to the source of each version included. Nothing in these terms limits those rights.
 
 # PolyForm Strict License 1.0.0
 
